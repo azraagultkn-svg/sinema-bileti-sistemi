@@ -14,17 +14,42 @@
                 Console.Write("Seçim: ");
                 string secim = Console.ReadLine();
 
+
                 switch (secim)
                 {
-                    case "1": BiletSat(); break;
-                    case "2": BiletIslemleri.BiletAra(); break;
-                    //case "3": Rapor.SalonDokumu(); break;
-                    // case "4": Rapor.SiralaVeYazdir(); break;
-                    // case "5": Rapor.GrupAlimi(); break;
-                    case "6": BiletIslemleri.BiletListele(); break;
-                    case "0": devam = false; break;
-                    default: Console.WriteLine("Geçersiz seçim."); break;
+                    case "1":
+                        BiletSat();
+                        break;
+
+                    case "2":
+                        Rapor.AraBilet();
+                        break;
+
+                    case "3":
+                        Rapor.SalonDokumu();
+                        break;
+
+                    case "4":
+                        Rapor.SiralaVeYazdir();
+                        break;
+
+                    case "5":
+                        Rapor.GrupAlimi();
+                        break;
+
+                    case "6":
+                        BiletIslemleri.BiletListele();
+                        break;
+
+                    case "0":
+                        devam = false;
+                        break;
+
+                    default:
+                        Console.WriteLine("Geçersiz seçim.");
+                        break;
                 }
+
             }
         }
 
