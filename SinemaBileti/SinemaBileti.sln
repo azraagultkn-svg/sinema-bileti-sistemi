@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36511.14 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsFormsApp1", "WindowsFormsApp1\WindowsFormsApp1.csproj", "{E164D82A-F3BB-4E72-98E0-3924C5EFDBBE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SinemaBileti", "SinemaBileti\SinemaBileti.csproj", "{20CE56F0-9DEA-4F1D-9157-E23696878F96}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,15 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{E164D82A-F3BB-4E72-98E0-3924C5EFDBBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{E164D82A-F3BB-4E72-98E0-3924C5EFDBBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{E164D82A-F3BB-4E72-98E0-3924C5EFDBBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{E164D82A-F3BB-4E72-98E0-3924C5EFDBBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{20CE56F0-9DEA-4F1D-9157-E23696878F96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20CE56F0-9DEA-4F1D-9157-E23696878F96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20CE56F0-9DEA-4F1D-9157-E23696878F96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20CE56F0-9DEA-4F1D-9157-E23696878F96}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {2C3382E0-E399-4FAB-BC2F-5ED526FA414A}
+		SolutionGuid = {09CCF101-39BA-495C-89F2-7A082DA47F8C}
 	EndGlobalSection
 EndGlobal

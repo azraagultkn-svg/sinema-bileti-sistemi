@@ -1,0 +1,15 @@
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\bin\Debug\net8.0\SinemaBileti.exe
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\bin\Debug\net8.0\SinemaBileti.deps.json
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\bin\Debug\net8.0\SinemaBileti.runtimeconfig.json
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\bin\Debug\net8.0\SinemaBileti.dll
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\bin\Debug\net8.0\SinemaBileti.pdb
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\SinemaBileti.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\SinemaBileti.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\SinemaBileti.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\SinemaBileti.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\SinemaBileti.sourcelink.json
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\SinemaBileti.dll
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\refint\SinemaBileti.dll
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\SinemaBileti.pdb
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\SinemaBileti.genruntimeconfig.cache
+C:\Users\LENOVO\OneDrive - Manisa Celal Bayar Üniversitesi\Belgeler\GitHub\sinema-bileti-sistemi\SinemaBileti\SinemaBileti\obj\Debug\net8.0\ref\SinemaBileti.dll
