@@ -1,0 +1,74 @@
+﻿using System;
+
+namespace SinemaBileti
+{
+    internal static class BiletIslemleri
+    {
+        public static bool BiletKaydet(string ad, string seansKodu, double tutar)
+        {
+            if (Veri.BiletSayisi >= Veri.MaxBilet)
+            {
+                Console.WriteLine("Bilet kapasitesi doldu.");
+                return false;
+            }
+
+            int i = Veri.BiletSayisi;
+
+            Veri.IzleyiciAdlari[i] = ad;
+            Veri.SeansKodlari[i] = seansKodu;
+            Veri.Tutarlar[i] = tutar;
+
+            Veri.BiletSayisi++;
+
+            Console.WriteLine($"Bilet kesildi: {ad}, {seansKodu}, Tutar: {tutar:F2} TL");
+
+            return true;
+        }
+
+        public static void BiletAra()
+        {
+            Console.Write("Aranacak izleyici adı: ");
+            string arananAd = Console.ReadLine() ?? "";
+
+            bool bulundu = false;
+
+            for (int i = 0; i < Veri.BiletSayisi; i++)
+            {
+                if (string.Equals(Veri.IzleyiciAdlari[i],
+                    arananAd, StringComparison.OrdinalIgnoreCase))
+                {
+                    Console.WriteLine($"İzleyici: {Veri.IzleyiciAdlari[i]}");
+                    Console.WriteLine($"Seans: {Veri.SeansKodlari[i]}");
+                    Console.WriteLine($"Tutar: {Veri.Tutarlar[i]:F2} TL");
+
+                    bulundu = true;
+                }
+            }
+
+            if (!bulundu)
+            {
+                Console.WriteLine("Bilet bulunamadı.");
+            }
+        }
+
+        public static void BiletListele()
+        {
+            if (Veri.BiletSayisi == 0)
+            {
+                Console.WriteLine("Henüz bilet satılmadı.");
+                return;
+            }
+
+            Console.WriteLine("--- SATILAN BİLETLER ---");
+
+            for (int i = 0; i < Veri.BiletSayisi; i++)
+            {
+                Console.WriteLine($"{i + 1}. Bilet");
+                Console.WriteLine($"İzleyici: {Veri.IzleyiciAdlari[i]}");
+                Console.WriteLine($"Seans: {Veri.SeansKodlari[i]}");
+                Console.WriteLine($"Tutar: {Veri.Tutarlar[i]:F2} TL");
+                Console.WriteLine("--------------------");
+            }
+        }
+    }
+}
