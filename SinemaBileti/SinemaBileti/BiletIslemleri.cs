@@ -4,6 +4,7 @@ namespace SinemaBileti
 {
     internal static class BiletIslemleri
     {
+        // Bilet kapasitesini kontrol eder ve bilet bilgilerini kaydeder.
         public static bool BiletKaydet(string ad, string seansKodu, double tutar)
         {
             if (Veri.BiletSayisi >= Veri.MaxBilet)
@@ -24,7 +25,8 @@ namespace SinemaBileti
 
             return true;
         }
-
+        
+       // İzleyici adına göre bilet arar ve bulunan bilet bilgilerini gösterir.
         public static void BiletAra()
         {
             Console.Write("Aranacak izleyici adı: ");
@@ -51,6 +53,7 @@ namespace SinemaBileti
             }
         }
 
+        // Satılan tüm biletleri izleyici adı, seans kodu ve tutar bilgileriyle listeler.
         public static void BiletListele()
         {
             if (Veri.BiletSayisi == 0)
