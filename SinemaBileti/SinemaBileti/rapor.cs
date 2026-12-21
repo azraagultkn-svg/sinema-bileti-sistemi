@@ -101,5 +101,40 @@ namespace SinemaBileti
             return birim * (1 - oran) +
                    GrupFiyat(kisi - 1, birim);
         }
+        // 6. Bilet istatistikleri
+        public static void BiletIstatistikleri()
+        {
+            if (Veri.BiletSayisi == 0)
+            {
+                Console.WriteLine("Bilet kaydı bulunamadı.");
+                return;
+            }
+
+            double toplam = 0;
+            double enYuksek = Veri.Tutarlar[0];
+            double enDusuk = Veri.Tutarlar[0];
+
+            for (int i = 0; i < Veri.BiletSayisi; i++)
+            {
+                double tutar = Veri.Tutarlar[i];
+
+                toplam += tutar;
+
+                if (tutar > enYuksek)
+                    enYuksek = tutar;
+
+                if (tutar < enDusuk)
+                    enDusuk = tutar;
+            }
+
+            double ortalama = toplam / Veri.BiletSayisi;
+
+            Console.WriteLine("\n--- Bilet İstatistikleri ---");
+            Console.WriteLine($"Toplam bilet: {Veri.BiletSayisi}");
+            Console.WriteLine($"Toplam hasılat: {toplam:F2} TL");
+            Console.WriteLine($"En yüksek bilet: {enYuksek:F2} TL");
+            Console.WriteLine($"En düşük bilet: {enDusuk:F2} TL");
+            Console.WriteLine($"Ortalama bilet: {ortalama:F2} TL");
+        }
     }
 }

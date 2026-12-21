@@ -11,6 +11,7 @@
                 Console.WriteLine("1-Bilet Sat  2-Bilet Ara  3-Salon Hasılatı");
                 Console.WriteLine("4-Tutara Göre Sırala  5-Grup Alımı  0-Çıkış");
                 Console.WriteLine("6-Bilet Listele");
+                Console.WriteLine("7-Bilet İstatistikleri");
                 Console.Write("Seçim: ");
                 string secim = Console.ReadLine();
 
@@ -39,6 +40,10 @@
 
                     case "6":
                         BiletIslemleri.BiletListele();
+                        break;
+
+                    case "7":
+                        Rapor.BiletIstatistikleri();
                         break;
 
                     case "0":
