@@ -7,6 +7,23 @@ namespace SinemaBileti
         // Bilet kapasitesini kontrol eder ve bilet bilgilerini kaydeder.
         public static bool BiletKaydet(string ad, string seansKodu, double tutar)
         {
+            if (string.IsNullOrWhiteSpace(ad))
+            {
+                Console.WriteLine("İzleyici adı boş bırakılamaz.");
+                return false;
+            }
+
+            if (string.IsNullOrWhiteSpace(seansKodu))
+            {
+                Console.WriteLine("Seans kodu boş bırakılamaz.");
+                return false;
+            }
+
+            if (!double.IsFinite(tutar) || tutar <= 0)
+            {
+                Console.WriteLine("Geçersiz bilet tutarı.");
+                return false;
+            }
             if (Veri.BiletSayisi >= Veri.MaxBilet)
             {
                 Console.WriteLine("Bilet kapasitesi doldu.");
